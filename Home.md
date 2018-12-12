@@ -1,5 +1,6 @@
 ## Curated list
 
+[Awesome dotfiles](https://project-awesome.org/webpro/awesome-dotfiles)  
 [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)  
 
 ## Favorite

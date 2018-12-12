@@ -4,4 +4,5 @@
 
 # Commands
 
-infocmp - compare or print out terminfo descriptions
+infocmp - compare or print out terminfo descriptions  
+tput, reset - initialize a terminal or query terminfo database  

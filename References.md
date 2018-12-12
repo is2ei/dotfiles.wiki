@@ -1,3 +1,0 @@
-# Bashrc
-
-[本当に正しい .bashrc と .bash_profile の使ひ分け](https://qiita.com/magicant/items/d3bb7ea1192e63fba850)

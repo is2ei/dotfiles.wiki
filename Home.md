@@ -1,4 +1,5 @@
 [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles)  
+[necolas/dotfiles](https://github.com/necolas/dotfiles)  
 [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)   
 [sbuss/dotfiles](https://github.com/sbuss/dotfiles)  
 [mingrammer/dotfiles](https://github.com/mingrammer/dotfiles)  

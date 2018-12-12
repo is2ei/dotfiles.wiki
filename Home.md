@@ -5,5 +5,6 @@
 
 ## Favorite
 
+[mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles)  
 [sbuss/dotfiles](https://github.com/sbuss/dotfiles)  
 [mingrammer/dotfiles](https://github.com/mingrammer/dotfiles)  

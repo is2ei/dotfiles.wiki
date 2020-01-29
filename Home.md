@@ -1,5 +1,6 @@
 ## Awesome example
 - [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles)
+- [lewagon/dotfiles](https://github.com/lewagon/dotfiles) - Default configuration for Le Wagon's students
 - [necolas/dotfiles](https://github.com/necolas/dotfiles)
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)
 - [sbuss/dotfiles](https://github.com/sbuss/dotfiles)

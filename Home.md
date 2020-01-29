@@ -5,6 +5,7 @@
 - [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) - A set of vim, zsh, git, and tmux configuration files.
 - [holman/dotfiles](https://github.com/holman/dotfiles) - @holman does dotfiles
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) - A curated list of dotfiles resources.
+- [paulirish/dotfiles](https://github.com/paulirish/dotfiles) - paul's shell, git, etc config files. also homebrew, migration setup. good stuff.
 - [necolas/dotfiles](https://github.com/necolas/dotfiles)
 - [sbuss/dotfiles](https://github.com/sbuss/dotfiles)
 - [mingrammer/dotfiles](https://github.com/mingrammer/dotfiles)

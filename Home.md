@@ -4,8 +4,8 @@
 - [skwp/dotfiles](https://github.com/skwp/dotfiles) - YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen
 - [thoughtbot/dotfiles](https://github.com/thoughtbot/dotfiles) - A set of vim, zsh, git, and tmux configuration files.
 - [holman/dotfiles](https://github.com/holman/dotfiles) - @holman does dotfiles
+- [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) - A curated list of dotfiles resources.
 - [necolas/dotfiles](https://github.com/necolas/dotfiles)
-- [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)
 - [sbuss/dotfiles](https://github.com/sbuss/dotfiles)
 - [mingrammer/dotfiles](https://github.com/mingrammer/dotfiles)
 - [Awesome dotfiles](https://project-awesome.org/webpro/awesome-dotfiles)

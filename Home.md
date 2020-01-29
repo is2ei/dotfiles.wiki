@@ -1,5 +1,5 @@
 ## Awesome example
-- [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles)
+- [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) - 🔧 .files, including ~/.macos — sensible hacker defaults for macOS
 - [lewagon/dotfiles](https://github.com/lewagon/dotfiles) - Default configuration for Le Wagon's students
 - [necolas/dotfiles](https://github.com/necolas/dotfiles)
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles)

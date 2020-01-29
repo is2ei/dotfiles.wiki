@@ -6,10 +6,7 @@
 - [holman/dotfiles](https://github.com/holman/dotfiles) - @holman does dotfiles
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) - A curated list of dotfiles resources.
 - [paulirish/dotfiles](https://github.com/paulirish/dotfiles) - paul's shell, git, etc config files. also homebrew, migration setup. good stuff.
-- [necolas/dotfiles](https://github.com/necolas/dotfiles)
-- [sbuss/dotfiles](https://github.com/sbuss/dotfiles)
-- [mingrammer/dotfiles](https://github.com/mingrammer/dotfiles)
-- [Awesome dotfiles](https://project-awesome.org/webpro/awesome-dotfiles)
+- [anishathalye/dotbot](https://github.com/anishathalye/dotbot) - A tool that bootstraps your dotfiles ⚡️
 
 ## zsh
 - [5 tips to improve productivity with zsh | Opensource.com](https://opensource.com/article/18/9/tips-productivity-zsh)
